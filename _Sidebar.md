@@ -1,3 +1,3 @@
 # Home  
 
-[Google](www.google.com)
+[Picking](https://github.com/pwangvai/docsdemo/wiki/Picking)
